@@ -20,13 +20,14 @@ nav_order: 5
 
 ## Poster Presentations
 
-1. **Integrative phenotyping combining metabolomics, molecular biology, and remote sensing, revealed a varietal signature in response to a heatwave event in arid viticulture.** Poster presentation, Enoforum: GreenWINE 2025, 19-20 May 2025, Verona, Italy.
-2. **Effect of salinity and water regime, mediated by rootstock, on cv. Syrah must metabolite profile and vine physiology.** Poster presentation, XIII International Symposium on Grapevine Breeding and Genetics, 10-17 July 2022, Pfalz, Germany.
-3. **Phenolic dynamics of berries from _Vitis vinifera_ cv. Syrah grafted on two contrasting rootstocks under combined salinity and water stressors, and its effect on wine quality.** Poster presentation, OENO Macrowine 2023, 10-13 July 2023, Bordeaux, France.
-4. **Regulation of central metabolism in the leaves of a grapevine varietal collection on a temperature cline.** Poster presentation, OENO Macrowine 2023, 10-13 July 2023, Bordeaux, France.
-5. **Phenolics and sugars dynamics in berries of _Vitis vinifera_ (L.) cv. Syrah grafted on contrasting rootstocks as affected by combined stressors.** Poster presentation, 44th World Congress of Vine and Wine and 21st General Assembly of the OIV, 5-9 June 2023, Cadiz, Spain.
-6. **Rootstocks mediate water deficit and salinity stress response in cv. Syrah physiology and metabolism.** Poster presentation, 8th International Conference of Drylands, Deserts, and Desertification, 27 Nov-01 Dec 2022, Ben-Gurion University of the Negev, Israel.
-7. **Metabolic profiling in cv. Syrah must and wine grafted on two rootstocks under combined salt and water regimes.** Poster presentation, First Israel Metabolomics Meeting, 12 May 2022, Tel Aviv University, Israel.
+1. **Graph theory of stress: metabolomics insights into grapevine resilience across drought, salinity, and heat.** Reta K. and Fait A. Poster presentation, 2026, Ben-Gurion University of the Negev, Israel. <a href="{{ '/assets/pdf/posters/Reta_Fait_Graph_theory_of_stress_poster.pdf' | relative_url }}" target="_blank" rel="noopener">View poster</a>
+2. **Integrative phenotyping combining metabolomics, molecular biology, and remote sensing, revealed a varietal signature in response to a heatwave event in arid viticulture.** Poster presentation, Enoforum: GreenWINE 2025, 19-20 May 2025, Verona, Italy.
+3. **Effect of salinity and water regime, mediated by rootstock, on cv. Syrah must metabolite profile and vine physiology.** Poster presentation, XIII International Symposium on Grapevine Breeding and Genetics, 10-17 July 2022, Pfalz, Germany.
+4. **Phenolic dynamics of berries from _Vitis vinifera_ cv. Syrah grafted on two contrasting rootstocks under combined salinity and water stressors, and its effect on wine quality.** Poster presentation, OENO Macrowine 2023, 10-13 July 2023, Bordeaux, France.
+5. **Regulation of central metabolism in the leaves of a grapevine varietal collection on a temperature cline.** Poster presentation, OENO Macrowine 2023, 10-13 July 2023, Bordeaux, France.
+6. **Phenolics and sugars dynamics in berries of _Vitis vinifera_ (L.) cv. Syrah grafted on contrasting rootstocks as affected by combined stressors.** Poster presentation, 44th World Congress of Vine and Wine and 21st General Assembly of the OIV, 5-9 June 2023, Cadiz, Spain.
+7. **Rootstocks mediate water deficit and salinity stress response in cv. Syrah physiology and metabolism.** Poster presentation, 8th International Conference of Drylands, Deserts, and Desertification, 27 Nov-01 Dec 2022, Ben-Gurion University of the Negev, Israel.
+8. **Metabolic profiling in cv. Syrah must and wine grafted on two rootstocks under combined salt and water regimes.** Poster presentation, First Israel Metabolomics Meeting, 12 May 2022, Tel Aviv University, Israel.
 
 ## Presentation Themes
 
