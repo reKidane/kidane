@@ -20,7 +20,7 @@ nav_order: 5
 
 ## Poster Presentations
 
-1. **Graph theory of stress: metabolomics insights into grapevine resilience across drought, salinity, and heat.** Reta K. and Fait A. Poster presentation, 2026, Ben-Gurion University of the Negev, Israel. <a href="{{ '/assets/pdf/posters/Reta_Fait_Graph_theory_of_stress_poster.pdf' | relative_url }}" target="_blank" rel="noopener">View poster</a>
+1. **Graph theory of stress: metabolomics insights into grapevine resilience across drought, salinity, and heat.** Reta K. and Fait A. Poster presentation, Plant Metabolism: From Organelle to Organism, 23-24 November 2026, Weizmann Institute of Science, Rehovot, Israel. <a href="{{ '/assets/pdf/posters/Reta_Fait_Graph_theory_of_stress_poster.pdf' | relative_url }}" target="_blank" rel="noopener">View poster</a>
 2. **Integrative phenotyping combining metabolomics, molecular biology, and remote sensing, revealed a varietal signature in response to a heatwave event in arid viticulture.** Poster presentation, Enoforum: GreenWINE 2025, 19-20 May 2025, Verona, Italy.
 3. **Effect of salinity and water regime, mediated by rootstock, on cv. Syrah must metabolite profile and vine physiology.** Poster presentation, XIII International Symposium on Grapevine Breeding and Genetics, 10-17 July 2022, Pfalz, Germany.
 4. **Phenolic dynamics of berries from _Vitis vinifera_ cv. Syrah grafted on two contrasting rootstocks under combined salinity and water stressors, and its effect on wine quality.** Poster presentation, OENO Macrowine 2023, 10-13 July 2023, Bordeaux, France.
