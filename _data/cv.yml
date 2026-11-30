@@ -217,11 +217,11 @@ cv:
         icon: fa-solid fa-clipboard-check
         keywords: [Experimental design, multi-environment trials, SOPs, technical reports, ELN workflows, mentoring, project coordination]
 
-    Languages:
-      - name: Amharic
-        summary: Native
-      - name: English
-        summary: Fluent
+    # Languages:
+    #   - name: Amharic
+    #     summary: Native
+    #   - name: English
+    #     summary: Fluent
 
     Professional Service:
       - bullet: "Reviewer for The Plant Cell, Plant Physiology, Plant Stress, Plant Physiology and Biochemistry, Scientia Horticulturae, Cogent Food & Agriculture, Journal of Crop Improvement, African Journal of Plant Science, African Journal of Agricultural Research, and African Journal of Biotechnology."
