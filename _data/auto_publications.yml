@@ -1,5 +1,5 @@
 # Automatically updated from OpenAlex. Edit script settings, not this file.
-# Last updated: 2026-11-23
+# Last updated: 2026-11-30
 - title: "Multiscale Phenomics Reveals a Varietal Signature of Grapevine Response to Heatwaves"
   year: 2026
   date: "2026-07-22"
@@ -18,6 +18,22 @@
   openalex: "https://openalex.org/W7170043819"
   citations: 0
   type: "preprint"
+
+- title: "Metabolic network homeostasis and antagonistic stress response drive rootstock-mediated tolerance to combined salinity and water-deficit in grapevine cv. Syrah"
+  year: 2026
+  date: "2026-06-25"
+  authors:
+    - "Kidanemaryam Reta"
+    - "Yaniv Lupo"
+    - "Noga Sikron-Persi"
+    - "Tania Acuña"
+    - "Naftali Lazarovitch"
+    - "Aaron Fait"
+  source: "Plant Stress"
+  doi: "https://doi.org/10.1016/j.stress.2026.101456"
+  openalex: "https://openalex.org/W7165957910"
+  citations: 1
+  type: "article"
 
 - title: "Contrasting metabolic and physiological responses underlie rootstock-mediated tolerance to combined salinity and water-deficit stress in cv. Syrah"
   year: 2026
@@ -66,6 +82,33 @@
   citations: 8
   type: "article"
 
+- title: "Metabolic and physiological analysis reveals distinct salinity tipping point in Vitis vinifera cv. Syrah to enter a stress response mode"
+  year: 2025
+  date: "2025-04-23"
+  authors:
+    - "Kidanemaryam Reta"
+    - "Naftali Lazarovitch"
+    - "Aaron Fait"
+  source: "Plant Stress"
+  doi: "https://doi.org/10.1016/j.stress.2025.100864"
+  openalex: "https://openalex.org/W4409697335"
+  citations: 10
+  type: "article"
+
+- title: "Canopy management practices in warm environment vineyards to improve grape yield and quality in a changing climate. A review A vademecum to vine canopy management under the challenge of global warming"
+  year: 2025
+  date: "2025-02-01"
+  authors:
+    - "Kidanemaryam Reta"
+    - "Yishai Netzer"
+    - "Naftali Lazarovitch"
+    - "Aaron Fait"
+  source: "Scientia Horticulturae"
+  doi: "https://doi.org/10.1016/j.scienta.2025.113998"
+  openalex: "https://openalex.org/W4407183634"
+  citations: 50
+  type: "article"
+
 - title: "Metabolic and Physiological Analysis Reveals Distinct Salinity Tipping Point in Vitis Vinifera Cv. Syrah to Enter a Stress Response Mode"
   year: 2025
   date: "2025-01-01"
@@ -95,7 +138,7 @@
   source: "OENO One"
   doi: "https://doi.org/10.20870/oeno-one.2024.58.1.7148"
   openalex: "https://openalex.org/W4392748351"
-  citations: 10
+  citations: 12
   type: "article"
 
 - title: "Metabolic and Physiological Analysis Reveals Distinct Salinity Tipping Point in Vitis Vinifera Cv. Syrah to Enter a Stress Response Mode"
