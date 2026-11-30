@@ -22,6 +22,7 @@ nav: false
 
 ## Professional Memberships
 
+- Israeli Society of Plant Sciences, since 2023.
 - Ethiopian Biotechnology Society.
 - Crop Science Society of Ethiopia.
 
