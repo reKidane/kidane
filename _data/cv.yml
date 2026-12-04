@@ -3,7 +3,7 @@ cv:
   label: Plant Physiologist | Plant Biochemist | Predictive Modeling | Systems Crop Scientist
   email: kidane.et@gmail.com
   #phone: "+972587964242"
-  location: Be'er Sheva, Israel
+  location: Rehovot, Israel
   image: ""
   summary: Plant scientist with a PhD in plant biotechnology, specializing in crop physiology, plant metabolism, trait characterization under complex abiotic stresses, multi-omics integration, and predictive modeling for climate-resilient crop performance.
 
@@ -43,13 +43,21 @@ cv:
         end_date: 2012-07
 
     Experience:
+      - company: Weizmann Institute of Science and Max Planck Society
+        position: Postdoctoral Fellow, MPG-WIS Joint Postdoctoral Program
+        location: Rehovot, Israel
+        start_date: 2026-12
+        end_date: Present
+        highlights:
+          - Postdoctoral fellow in the MPG-WIS joint program, hosted by Dr. Natanella Illouz-Eliaz at the Weizmann Institute of Science and Prof. Detlef Weigel at the Max Planck Institute for Biology Tübingen.
+
       - company: Ben-Gurion University of the Negev
         position: Postdoctoral Researcher in Plant Metabolomics and Physiology
         location: Be'er Sheva, Israel
         start_date: 2025-11
-        end_date: Present
+        end_date: 2026-11
         highlights:
-          - Lead an OIV-funded integrative phenotyping project combining UAV-based thermal imaging, physiology, metabolomics, gene expression, and AI-assisted predictive modeling to identify climate-resilient varietal performance.
+          - Led an OIV-funded integrative phenotyping project combining UAV-based thermal imaging, physiology, metabolomics, gene expression, and AI-assisted predictive modeling to identify climate-resilient varietal performance.
           - Design above- and below-ground crop physiology experiments using gas exchange, chlorophyll fluorescence, ionomics, plant biochemistry, and multi-year field and controlled-environment phenotyping.
           - Generate and analyze metabolomics and volatilomics datasets using GC-MS, LC-MS, HS-SPME-GC-MS, multivariate statistics, network analysis, and machine learning.
           - Integrate multi-omics datasets to resolve carbon metabolism, ion partitioning, root-zone processes, and biochemical regulation underlying abiotic stress responses.
