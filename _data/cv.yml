@@ -157,12 +157,9 @@ cv:
 
     Projects:
       - name: Phosphate response of Arabidopsis root growth and tissue ionome
-        summary: Plate and sand minirhizobox experiment comparing wild type, arsk1, 28/60 and arsk1/28/60 lines under phosphate-sufficient (P+) and phosphate-deficient (P-) conditions.
-        start_date: 2026-11
-        end_date: 2026-12
-        highlights:
-          - Designed a randomized block plate layout of 4 lines by 2 phosphate levels across 8 plates and 192 seedlings.
-          - Quantified primary root growth after transfer and root and shoot elemental composition by ICP.
+        summary: Arabidopsis experiment on root growth and root and shoot elemental composition under phosphate-sufficient (P+) and phosphate-deficient (P-) conditions.
+        start_date: 2026-09
+        end_date: 2026-11
 
       - name: Integrative metabolomics, physiology, and predictive modeling in Vitis vinifera under elevated temperature
         summary: OIV-funded project linking physiology, metabolomics, UAV-based thermal phenotyping, gene expression, and AI-assisted forecasting to identify resilient grapevine varietal performance.
