@@ -1,17 +1,18 @@
 cv:
   name: Kidanemaryam Wagaw Reta
-  label: Plant Physiologist | Plant Biochemist | Predictive Modeling | Systems Crop Scientist
+  headline: Plant Physiologist | Plant Biochemist | Predictive Modeling | Systems Crop Scientist
   email: kidane.et@gmail.com
   #phone: "+972587964242"
   location: Rehovot, Israel
-  image: ""
-  summary: Plant scientist with a PhD in plant biotechnology, specializing in crop physiology, plant metabolism, trait characterization under complex abiotic stresses, multi-omics integration, and predictive modeling for climate-resilient crop performance.
 
   social_networks:
     - network: LinkedIn
       username: kidanemaryam-wagaw-reta
 
   sections:
+    Summary:
+      - "Plant scientist with a PhD in plant biotechnology, specializing in crop physiology, plant metabolism, trait characterization under complex abiotic stresses, multi-omics integration, and predictive modeling for climate-resilient crop performance."
+
     Education:
       - institution: Ben-Gurion University of the Negev
         location: Be'er Sheva, Israel
@@ -47,7 +48,7 @@ cv:
         position: Postdoctoral Fellow, MPG-WIS Joint Postdoctoral Program
         location: Rehovot, Israel
         start_date: 2026-12
-        end_date: Present
+        end_date: present
         highlights:
           - Postdoctoral fellow in the MPG-WIS joint program, working on genetic regulation of drought recovery and growth restoration, hosted by Dr. Natanella Illouz-Eliaz (Department of Plant and Environmental Sciences, Weizmann Institute of Science) and Prof. Detlef Weigel (Max Planck Institute for Biology Tübingen).
 
@@ -66,7 +67,7 @@ cv:
         position: Researcher II, Plant Molecular Breeder
         location: Addis Ababa, Ethiopia
         start_date: 2021-02
-        end_date: Present
+        end_date: present
         highlights:
           - Led crop improvement research for dryland production systems, integrating physiological phenotyping, quantitative genetics, molecular tools, and stress-resilient trait validation.
           - Applied genomic-assisted selection and molecular breeding approaches to accelerate selection and deployment of improved crop varieties.
@@ -92,14 +93,14 @@ cv:
           - Conducted seed quality assessment and certification for haricot bean production systems targeting local and export markets.
 
     Interests:
-      - name: Crop stress physiology
-        keywords: [Photosynthesis, gas exchange, chlorophyll fluorescence, heatwave stress, salinity, water deficit, stress thresholds]
-      - name: Plant metabolomics and multi-omics
-        keywords: [GC-MS, LC-MS, ionomics, transcriptomics, phenomics, metabolic network analysis, pathway analysis]
-      - name: Root-shoot interactions
-        keywords: [Root system architecture, ion selectivity, rootstock-mediated traits, plant-soil interactions, belowground phenotyping]
-      - name: Predictive crop performance
-        keywords: [Machine learning, UAV thermal sensing, high-throughput phenotyping, AI-assisted forecasting, climate resilience]
+      - label: Crop stress physiology
+        details: Photosynthesis, gas exchange, chlorophyll fluorescence, heatwave stress, salinity, water deficit, stress thresholds
+      - label: Plant metabolomics and multi-omics
+        details: GC-MS, LC-MS, ionomics, transcriptomics, phenomics, metabolic network analysis, pathway analysis
+      - label: Root-shoot interactions
+        details: Root system architecture, ion selectivity, rootstock-mediated traits, plant-soil interactions, belowground phenotyping
+      - label: Predictive crop performance
+        details: Machine learning, UAV thermal sensing, high-throughput phenotyping, AI-assisted forecasting, climate resilience
 
     Publications:
       - title: "Modulation of phenology and agronomical performance of Syrah grafted on two rootstocks under combined salinity and water stress conditions: A three-year field study"
@@ -110,7 +111,7 @@ cv:
           - Lazarovitch N.
           - Fait A.
         publisher: Plant Stress
-        releaseDate: 2025
+        releaseDate: "2025"
         url: https://doi.org/10.1016/j.stress.2025.101050
         summary: Three-year field study of rootstock-mediated phenology and agronomic performance under combined salinity and water stress.
 
@@ -120,7 +121,7 @@ cv:
           - Lazarovitch N.
           - Fait A.
         publisher: Plant Stress
-        releaseDate: 2025
+        releaseDate: "2025"
         url: https://doi.org/10.1016/j.stress.2025.100864
         summary: Integrative analysis identifying physiological, metabolic, and ionomic tipping points in grapevine salinity response.
 
@@ -131,7 +132,7 @@ cv:
           - Lazarovitch N.
           - Fait A.
         publisher: Scientia Horticulturae
-        releaseDate: 2025
+        releaseDate: "2025"
         url: https://doi.org/10.1016/j.scienta.2025.113998
         summary: Review of canopy management strategies for grape yield and quality under warming climates.
 
@@ -144,14 +145,14 @@ cv:
           - Rauchberger S.
           - Bar E.
         publisher: OENO One
-        releaseDate: 2024
+        releaseDate: "2024"
         url: https://doi.org/10.20870/oeno-one.2024.58.1.7148
 
       - title: Review on mechanisms of drought tolerance in sorghum (Sorghum bicolor (L.) Moench) basis and breeding methods
         authors:
           - Wagaw K.
         publisher: Academic Research Journal of Agricultural Science and Research
-        releaseDate: 2019
+        releaseDate: "2019"
         url: https://doi.org/10.14662/ARJASR2019.007
 
     Projects:
@@ -188,42 +189,46 @@ cv:
           - Funded by the Bill & Melinda Gates Foundation
 
     Awards:
-      - title: Research grant
-        awarder: International Organisation of Vine and Wine
-        date: 2023
-        summary: OIV grant for integrative grapevine phenotyping and predictive modeling research.
-      - title: AKIS Publication Prize
-        awarder: Ben-Gurion University of the Negev
-        date: 2025
-      - title: MASOK research grant
-        awarder: Ben-Gurion University of the Negev
-        date: 2024
-      - title: Travel grant
-        awarder: Prism Charitable Trust, Ben-Gurion University of the Negev
-        date: 2024
-      - title: Tamar Golan Africa Center Award
-        awarder: Ben-Gurion University of the Negev
-        date: 2022
-      - title: Silver Medal recognition
-        awarder: 7th Ethiopian Science, Technology and Innovation Awards
-        date: 2016
-      - title: Distinction Honor Award
-        awarder: Haramaya University
-        date: 2012
+      - name: MPG-WIS Joint Postdoctoral Fellowship
+        date: "2026"
+        summary: Max Planck Society and Weizmann Institute of Science
+      - name: Research grant
+        date: "2023"
+        summary: International Organisation of Vine and Wine
+        highlights:
+          - OIV grant for integrative grapevine phenotyping and predictive modeling research.
+      - name: AKIS Publication Prize
+        date: "2025"
+        summary: Ben-Gurion University of the Negev
+      - name: MASOK research grant
+        date: "2024"
+        summary: Ben-Gurion University of the Negev
+      - name: Travel grant
+        date: "2024"
+        summary: Prism Charitable Trust, Ben-Gurion University of the Negev
+      - name: Tamar Golan Africa Center Award
+        date: "2022"
+        summary: Ben-Gurion University of the Negev
+      - name: Silver Medal recognition
+        date: "2016"
+        summary: 7th Ethiopian Science, Technology and Innovation Awards
+      - name: Distinction Honor Award
+        date: "2012"
+        summary: Haramaya University
 
     Skills:
-      - name: Crop physiology and phenotyping
+      - label: Crop physiology and phenotyping
         icon: fa-solid fa-seedling
-        keywords: [Gas exchange, LI-COR, chlorophyll fluorescence, MicroPAM, root phenotyping, root system architecture, shoot physiology]
-      - name: Metabolomics and molecular phenotyping
+        details: Gas exchange, LI-COR, chlorophyll fluorescence, MicroPAM, root phenotyping, root system architecture, shoot physiology
+      - label: Metabolomics and molecular phenotyping
         icon: fa-solid fa-flask
-        keywords: [GC-MS, LC-MS, HS-SPME-GC-MS, ICP-OES, metabolite identification, spectral curation, transcriptomics integration]
-      - name: Computational biology and data science
+        details: GC-MS, LC-MS, HS-SPME-GC-MS, ICP-OES, metabolite identification, spectral curation, transcriptomics integration
+      - label: Computational biology and data science
         icon: fa-solid fa-chart-line
-        keywords: [R, Python, machine learning, predictive modeling, network analysis, PCA, PLS-DA, sPLS-DA, GxE analysis]
-      - name: Research operations
+        details: R, Python, machine learning, predictive modeling, network analysis, PCA, PLS-DA, sPLS-DA, GxE analysis
+      - label: Research operations
         icon: fa-solid fa-clipboard-check
-        keywords: [Experimental design, multi-environment trials, SOPs, technical reports, ELN workflows, mentoring, project coordination]
+        details: Experimental design, multi-environment trials, SOPs, technical reports, ELN workflows, mentoring, project coordination
 
     # Languages:
     #   - name: Amharic

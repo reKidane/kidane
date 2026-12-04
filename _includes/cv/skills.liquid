@@ -9,9 +9,12 @@
         <i class="{{ entry.icon }}"></i>
       {% endif %}
       <strong>
-        {{- entry.name -}}
+        {{- entry.name | default: entry.label -}}
         {%- if entry.level %} ({{ entry.level }}){% endif %}:</strong
       >
+      {% if entry.details %}
+        {{ entry.details }}
+      {% endif %}
       {% if entry.keywords %}
         {% for keyword in entry.keywords %}
           {% if forloop.last %}
