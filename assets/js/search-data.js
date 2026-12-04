@@ -136,7 +136,7 @@ ninja.data = [{
           section: "News",},{id: "news-new-preprint-on-research-square-multiscale-phenomics-reveals-a-varietal-signature-of-grapevine-response-to-heatwaves-leaf-physiology-metabolomics-gene-expression-and-uav-thermal-imaging-across-six-vitis-vinifera-varieties-and-three-seasons-show-distinct-varietal-strategies-for-coping-with-heat-from-the-oiv-funded-heatwave-project-doi-10-21203-rs-3-rs-10256443-v1",
           title: 'New preprint on Research Square; Multiscale phenomics reveals a varietal signature of grapevine...',
           description: "",
-          section: "News",},{id: "news-started-on-1-december-2026-as-a-postdoctoral-fellow-in-the-mpg-wis-joint-postdoctoral-program-of-the-max-planck-society-and-the-weizmann-institute-of-science-hosted-by-dr-natanella-illouz-eliaz-at-the-weizmann-institute-of-science-and-prof-detlef-weigel-at-the-max-planck-institute-for-biology-tübingen",
+          section: "News",},{id: "news-started-on-1-december-2026-as-a-postdoctoral-fellow-in-the-mpg-wis-joint-postdoctoral-program-of-the-max-planck-society-and-the-weizmann-institute-of-science-working-on-genetic-regulation-of-drought-recovery-and-growth-restoration-hosted-by-dr-natanella-illouz-eliaz-department-of-plant-and-environmental-sciences-weizmann-institute-of-science-and-prof-detlef-weigel-max-planck-institute-for-biology-tübingen",
           title: 'Started on 1 December 2026 as a postdoctoral fellow in the MPG-WIS joint...',
           description: "",
           section: "News",},{id: "projects-integrative-grapevine-phenotyping-and-predictive-modeling",
