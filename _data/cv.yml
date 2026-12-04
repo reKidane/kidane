@@ -58,10 +58,11 @@ cv:
         start_date: 2025-11
         end_date: 2026-11
         highlights:
-          - Led an OIV-funded integrative phenotyping project combining UAV-based thermal imaging, physiology, metabolomics, gene expression, and AI-assisted predictive modeling to identify climate-resilient varietal performance.
-          - Design above- and below-ground crop physiology experiments using gas exchange, chlorophyll fluorescence, ionomics, plant biochemistry, and multi-year field and controlled-environment phenotyping.
+          - Led an OIV-funded project on grapevine heatwave resilience as Principal Investigator, phenotyping six cultivars over three seasons with gas exchange, UAV thermal imaging, metabolomics, and gene expression.
+          - Screened 30 grapevine cultivars across two years and two vineyard locations differing by about 2 °C, profiling berry skin and pulp composition and primary and secondary metabolites from veraison to harvest.
+          - Built a heatwave early-warning system that links historical weather and plant records with current climate data to flag vine heat risk ahead of heatwave events.
           - Generate and analyze metabolomics and volatilomics datasets using GC-MS, LC-MS, HS-SPME-GC-MS, multivariate statistics, network analysis, and machine learning.
-          - Integrate multi-omics datasets to resolve carbon metabolism, ion partitioning, root-zone processes, and biochemical regulation underlying abiotic stress responses.
+          - Integrate physiology with metabolite, transcript, and volatile profiles using DIABLO, multiple factor analysis, predictive modeling, and metabolic network analysis.
 
       - company: Bio and Emerging Technology Institute
         position: Researcher II, Plant Molecular Breeder
@@ -224,13 +225,13 @@ cv:
     Skills:
       - label: Crop physiology and phenotyping
         icon: fa-solid fa-seedling
-        details: Gas exchange, LI-COR, chlorophyll fluorescence, MicroPAM, root phenotyping, root system architecture, shoot physiology
+        details: Gas exchange (LI-COR 6800, LI-600), chlorophyll fluorescence (PAM), UAV thermal imaging, spectrophotometry of anthocyanins, carotenoids and chlorophyll, root phenotyping, root system architecture, shoot physiology
       - label: Metabolomics and molecular phenotyping
         icon: fa-solid fa-flask
         details: GC-MS, LC-MS, HS-SPME-GC-MS, ICP-OES, metabolite identification, spectral curation, transcriptomics integration
       - label: Computational biology and data science
         icon: fa-solid fa-chart-line
-        details: R, Python, machine learning, predictive modeling, network analysis, PCA, PLS-DA, sPLS-DA, GxE analysis
+        details: R, Python, machine learning, predictive modeling, network analysis, multi-omics integration (DIABLO, MFA), PCA, PLS-DA, sPLS-DA, GxE analysis
       - label: Research operations
         icon: fa-solid fa-clipboard-check
         details: Experimental design, multi-environment trials, SOPs, technical reports, ELN workflows, mentoring, project coordination
@@ -240,6 +241,10 @@ cv:
     #     summary: Native
     #   - name: English
     #     summary: Fluent
+
+    Teaching and Mentoring:
+      - bullet: "Assisted the laboratory component of a PhD-level metabolomics course at Ben-Gurion University of the Negev for four years."
+      - bullet: "Mentored graduate students and junior researchers."
 
     Professional Service:
       - bullet: "Reviewer for The Plant Cell, Plant Physiology, Plant Stress, Plant Physiology and Biochemistry, Scientia Horticulturae, Cogent Food & Agriculture, Journal of Crop Improvement, African Journal of Plant Science, African Journal of Agricultural Research, and African Journal of Biotechnology."
