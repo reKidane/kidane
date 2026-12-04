@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started on 1 December 2026 as a postdoctoral fellow in the [MPG-WIS joint postdoctoral program](https://www.weizmann.ac.il/sites/mpg-wis/current-postdocs-alumni) of the Max Planck Society and the Weizmann Institute of Science, hosted by Dr. Natanella Illouz-Eliaz at the Weizmann Institute of Science and Prof. Detlef Weigel at the Max Planck Institute for Biology Tübingen.
+Started on 1 December 2026 as a postdoctoral fellow in the [MPG-WIS joint postdoctoral program](https://www.weizmann.ac.il/sites/mpg-wis/current-postdocs-alumni) of the Max Planck Society and the Weizmann Institute of Science, working on genetic regulation of drought recovery and growth restoration, hosted by Dr. Natanella Illouz-Eliaz (Department of Plant and Environmental Sciences, Weizmann Institute of Science) and Prof. Detlef Weigel (Max Planck Institute for Biology Tübingen).
