@@ -11,30 +11,28 @@ cv:
 
   sections:
     Summary:
-      - "Plant scientist with a PhD in plant biotechnology, specializing in crop physiology, plant metabolism, trait characterization under complex abiotic stresses, multi-omics integration, and predictive modeling for climate-resilient crop performance."
+      - "Plant stress physiologist and biochemist working on crop responses to salinity, drought and heat, now a postdoctoral fellow in the MPG-WIS joint program studying the genetic regulation of drought recovery and growth restoration. My doctoral research on grafted grapevine under combined salinity and water deficit, across three field seasons, showed that stress identity, rather than severity, determines the hierarchy of physiological and metabolic limitation, and identified rootstock-mediated Cl⁻ exclusion and metabolic network homeostasis as drivers of tolerance. Since 2023 I have been Principal Investigator of an OIV-funded project on grapevine heatwave resilience across a 30-variety collection; its multiscale phenomics study of six varieties over three heatwave seasons showed that tolerant varieties such as Syrah sustain stomatal conductance, CO2 assimilation and electron transport with cooler canopies, a varietal signature detectable at field scale by UAV thermal imaging. I combine gas exchange with FvCB modeling, photosynthetic limitation partitioning, PAM fluorometry, plant water status and ionomics, and link these traits to targeted and untargeted metabolomics, RT-qPCR gene expression and metabolic network inference, integrated through multi-omics and machine-learning models in R and Python. Before my PhD, I spent seven years breeding sorghum for dryland environments with GBS-based SNP genotyping, marker-assisted selection and multi-environment trials, contributing to 11 released varieties."
 
     Education:
       - institution: Ben-Gurion University of the Negev
         location: Be'er Sheva, Israel
-        area: Plant Metabolomics
+        area: Plant Physiology and Metabolomics
         studyType: PhD
         start_date: 2021-10
-        end_date: 2025-11
+        end_date: 2026-03
         highlights:
-          - "Thesis: Responses of Vitis vinifera grafts to combined abiotic stress: Physiology and Metabolism."
-          - Designed and executed multi-season experiments across field, greenhouse, and semi-controlled systems to quantify grapevine responses to combined salinity, heatwave, and water stress.
-          - Integrated physiology with metabolomics, transcriptomics, ionomics, phenomics, and root-shoot phenotyping to identify mechanisms and traits associated with stress resilience.
-          - Developed predictive and network-based analyses linking environmental variables, physiological traits, molecular responses, and crop performance.
+          - "Dissertation: Responses of Vitis vinifera grafts to combined abiotic stress: Physiology and Metabolism."
+          - Thesis submitted October 2025; degree certified 30 March 2026.
+          - "Supervisors: Prof. Aaron Fait and Prof. Naftali Lazarovitch."
 
       - institution: Jimma University
         location: Ethiopia
         area: Plant Breeding
         studyType: MSc
         start_date: 2016-10
-        end_date: 2018-10
+        end_date: 2018-11
         highlights:
-          - "Thesis: Assessment of heterotic performance and combining ability of Ethiopian elite sorghum (Sorghum bicolor (L.) Moench) lines."
-          - Designed field-based experiments for hybrid sorghum development and evaluated heterosis, combining ability, stability, and genotype-by-environment interactions.
+          - "Thesis: Assessment of heterotic performance and combining ability of Ethiopian elite sorghum lines."
 
       - institution: Haramaya University
         location: Ethiopia
@@ -53,36 +51,57 @@ cv:
           - Postdoctoral fellow in the MPG-WIS joint program, working on genetic regulation of drought recovery and growth restoration, hosted by Dr. Natanella Illouz-Eliaz (Department of Plant and Environmental Sciences, Weizmann Institute of Science) and Prof. Detlef Weigel (Max Planck Institute for Biology Tübingen).
 
       - company: Ben-Gurion University of the Negev
-        position: Postdoctoral Researcher in Plant Metabolomics and Physiology
+        position: Postdoctoral Researcher in Plant Physiology and Metabolomics
         location: Be'er Sheva, Israel
         start_date: 2025-11
         end_date: 2026-11
         highlights:
-          - Led an OIV-funded project on grapevine heatwave resilience as Principal Investigator, phenotyping six cultivars over three seasons with gas exchange, UAV thermal imaging, metabolomics, and gene expression.
-          - Screened 30 grapevine cultivars across two years and two vineyard locations differing by about 2 °C, profiling berry skin and pulp composition and primary and secondary metabolites from veraison to harvest.
-          - Built a heatwave early-warning system that links historical weather and plant records with current climate data to flag vine heat risk ahead of heatwave events.
-          - Generate and analyze metabolomics and volatilomics datasets using GC-MS, LC-MS, HS-SPME-GC-MS, multivariate statistics, network analysis, and machine learning.
-          - Integrate physiology with metabolite, transcript, and volatile profiles using DIABLO, multiple factor analysis, predictive modeling, and metabolic network analysis.
+          - Continued as Principal Investigator of the OIV-funded heatwave project across a 30-variety grapevine collection, integrating PAM fluorometry, LI-COR gas exchange with the FvCB model, UAV-based thermal imaging, metabolomics, gene expression and phenomics to characterize genotype-dependent heat stress and recovery responses.
+          - Generated and processed untargeted and targeted metabolomics data (GC-MS, LC-MS, HS-SPME-GC-MS) from raw output to annotated matrix, and applied Gaussian graphical and differential network analysis to resolve genotype-specific metabolic reprogramming under heat stress.
+          - Profiled stress-responsive gene families by RT-qPCR and integrated gene expression with metabolomics and phenomics.
+          - Built a comparative machine-learning framework benchmarking 30 model architectures in Python and R to predict grapevine yield across seasons, graft combinations and stress regimes.
+          - Led an Arabidopsis phosphate experiment on root growth and root and shoot elemental composition under phosphate-sufficient and phosphate-deficient conditions.
+          - Conducted root architecture phenotyping and ion partitioning under NPK gradients in citrus, in collaboration with Gilat Research Center, Volcani Institute.
+          - Mentored graduate students and junior researchers, and managed grant deliverables and scientific reporting.
 
-      - company: Bio and Emerging Technology Institute
+      - company: Ben-Gurion University of the Negev
+        position: Graduate Research Assistant (PhD student) in Plant Physiology and Metabolomics
+        location: Be'er Sheva, Israel
+        start_date: 2021-10
+        end_date: 2025-11
+        highlights:
+          - Investigated contrasting rootstock genotypes grafted onto a common scion (cv. Syrah) as a natural genetic variation experiment across three field seasons under combined salinity and water deficit.
+          - Principal Investigator of the OIV-funded grapevine heatwave project from 2023, phenotyping six varieties over three heatwave seasons (2022 to 2024) with gas exchange, chlorophyll fluorescence, GC-MS metabolomics, targeted gene expression and UAV thermal imaging to establish a varietal heat-tolerance signature.
+          - Ran experiments on an automated rotating carousel lysimeter, measuring stem water potential, leaf relative water content, LI-COR 6800 gas exchange (Vcmax, Jmax, TPU), LI-600 porometry, MicroPAM field fluorometry with custom scripted logging and minirhizotron root imaging; led a multi-ionic irrigation experiment.
+          - Quantified salinity and water-stress thresholds for yield breakpoints and phenological shifts with Maas-Hoffman and segmented-regression models.
+          - Quantified ion accumulation (ICP-OES; Na⁺, Cl⁻, K⁺, Ca²⁺, Mg²⁺), Cl⁻ exclusion thresholds, photosynthetic performance, phenology and yield across genotypes over three field seasons.
+          - Profiled leaf metabolomes (GC-MS, LC-MS) and volatilomes (HS-SPME-GC-MS) to characterize stress-induced metabolic reorganization and genotype-specific signatures.
+          - Built Gaussian graphical, Bayesian and differential metabolic networks (igraph, Cytoscape) to characterize network rewiring and antagonistic, additive and synergistic stress interactions.
+          - Applied mixOmics-DIABLO integration and machine learning (random forest, elastic net, XGBoost, segmented regression) to define stress tipping points and cross-omics biomarkers predictive of agronomic performance.
+          - Led parallel experiments alongside the dissertation, including antique grapevine varieties under drought pulses and salinity.
+
+      - company: Bio and Emerging Technology Institute (BETin)
         position: Researcher II, Plant Molecular Breeder
         location: Addis Ababa, Ethiopia
         start_date: 2021-02
-        end_date: present
+        end_date: 2024-11
         highlights:
-          - Led crop improvement research for dryland production systems, integrating physiological phenotyping, quantitative genetics, molecular tools, and stress-resilient trait validation.
-          - Applied genomic-assisted selection and molecular breeding approaches to accelerate selection and deployment of improved crop varieties.
-          - Coordinated multi-institutional, internationally funded research programs including BIOINNOVATE Africa.
+          - On study leave from October 2021 to November 2024.
+          - Led crop improvement research integrating physiological phenotyping, quantitative genetics and SNP-based genomic-assisted selection, releasing two dual-purpose sorghum varieties for dryland areas (BIOINNOVATE Africa).
+          - Conducted seed biology studies on germination, dormancy and vigor, and quantified seedling emergence under soil compaction, substrate stiffness, moisture deficit and waterlogging.
+          - Coordinated the BIOINNOVATE Africa multi-institutional program across regional partner institutions.
 
-      - company: Ethiopian Institute of Agricultural Research
-        position: Junior Researcher to Associate Researcher, Plant Breeder
+      - company: Ethiopian Institute of Agricultural Research (EIAR)
+        position: Junior to Associate Researcher, Plant Breeding and Genetics
         location: Addis Ababa, Ethiopia
         start_date: 2014-05
         end_date: 2021-01
         highlights:
-          - Designed and implemented breeding schemes, crossing, hybridization, and heterosis exploitation that led to three improved sorghum varieties and contributed to eight more released varieties as part of a team.
-          - Led large-scale phenotyping and physiological characterization of sorghum germplasm across multi-environment trials.
-          - Integrated field phenotyping, SNP-based genotyping, genotype-phenotype association analysis, and data-driven selection pipelines.
+          - Applied GBS-based SNP genotyping, marker-assisted selection and genotype-phenotype association analysis across sorghum diversity panels; led the release of one improved variety and contributed to eight more, including ESH-4, ESH-5, Dibaba and Jiru.
+          - Phenotyped root architecture (rhizobox, WinRHIZO, ImageJ) and linked root length, angle and lateral density to transpiration efficiency and yield under moisture stress.
+          - Managed seed multiplication of released varieties with private seed companies, farmer cooperatives, resellers and smallholder farmers.
+          - Performed forward genetics screening through radiation-induced mutagenesis in sorghum for loss-of-function alleles in Striga-related genes.
+          - Coordinated the CultiAF-2 and MERCI-I programs with the University of Queensland and ICRISAT, co-authored the national Sorghum Breeding Manual, and led national deployment of breeding database platforms.
 
       - company: Amhara Bureau of Agriculture, Amhara Sayint Agricultural Office
         position: Crop Production and Protection Expert, System Agronomist
@@ -90,8 +109,8 @@ cv:
         start_date: 2012-10
         end_date: 2014-04
         highlights:
-          - Provided field-level agronomic diagnostics and advisory support for maize, wheat, barley, and haricot bean production.
-          - Conducted seed quality assessment and certification for haricot bean production systems targeting local and export markets.
+          - Assessed the performance of wheat, maize, barley and common bean under field constraints and interpreted yield gaps in smallholder systems.
+          - Applied seed physiology to quality assessment and certification for local seed distribution.
 
     Interests:
       - label: Crop stress physiology
@@ -104,151 +123,168 @@ cv:
         details: Machine learning, UAV thermal sensing, high-throughput phenotyping, AI-assisted forecasting, climate resilience
 
     Publications:
-      - title: "Modulation of phenology and agronomical performance of Syrah grafted on two rootstocks under combined salinity and water stress conditions: A three-year field study"
-        authors:
-          - Reta K.
-          - Lupo Y.
-          - Persi N.S.
-          - Lazarovitch N.
-          - Fait A.
+      - title: Metabolic network homeostasis and antagonistic stress response drive rootstock-mediated tolerance to combined salinity and water-deficit in grapevine cv. Syrah
+        authors: [Reta K., Lupo Y., Sikron-Persi N., Acuña T., Lazarovitch N., Fait A.]
+        publisher: Plant Stress
+        releaseDate: "2026"
+        url: https://doi.org/10.1016/j.stress.2026.101456
+
+      - title: "Modulation of phenology and agronomical performance of Syrah grafted on two rootstocks under combined salinity and water stress: A three-year field study"
+        authors: [Reta K., Lupo Y., Persi N.S., Lazarovitch N., Fait A.]
         publisher: Plant Stress
         releaseDate: "2025"
         url: https://doi.org/10.1016/j.stress.2025.101050
-        summary: Three-year field study of rootstock-mediated phenology and agronomic performance under combined salinity and water stress.
 
-      - title: Integrated metabolomics, ionomics, physiology, and network analysis reveals distinct salinity tipping point in Vitis vinifera cv. Syrah to enter a stress response mode
-        authors:
-          - Reta K.
-          - Lazarovitch N.
-          - Fait A.
+      - title: Metabolic and physiological analysis reveals distinct salinity tipping point in Vitis vinifera cv. Syrah to enter a stress response mode
+        authors: [Reta K., Lazarovitch N., Fait A.]
         publisher: Plant Stress
         releaseDate: "2025"
         url: https://doi.org/10.1016/j.stress.2025.100864
-        summary: Integrative analysis identifying physiological, metabolic, and ionomic tipping points in grapevine salinity response.
 
       - title: Canopy management practices in warm environment vineyards to improve grape yield and quality in a changing climate
-        authors:
-          - Reta K.
-          - Netzer Y.
-          - Lazarovitch N.
-          - Fait A.
+        authors: [Reta K., Netzer Y., Lazarovitch N., Fait A.]
         publisher: Scientia Horticulturae
         releaseDate: "2025"
         url: https://doi.org/10.1016/j.scienta.2025.113998
-        summary: Review of canopy management strategies for grape yield and quality under warming climates.
 
-      - title: Improved berry and wine quality of Vitis vinifera L. cv. Gewurztraminer grown in an arid climate using a Y-shaped training system
-        authors:
-          - Zohar Y.
-          - Reta K.
-          - Drori E.
-          - Gliksman U.
-          - Rauchberger S.
-          - Bar E.
+      - title: Improved berry and wine quality of Vitis vinifera cv. Gewürztraminer grown in an arid climate using a Y-shaped training system
+        authors: [Zohar Y., Reta K., Drori E., Gliksman U., Rauchberger S., Bar E., et al.]
         publisher: OENO One
         releaseDate: "2024"
         url: https://doi.org/10.20870/oeno-one.2024.58.1.7148
 
-      - title: Review on mechanisms of drought tolerance in sorghum (Sorghum bicolor (L.) Moench) basis and breeding methods
-        authors:
-          - Wagaw K.
+      - title: Distinguishing stable genotypes and mega-environments for grain yield performance of sorghum genotypes using spatial analysis
+        authors: [Wagaw K., Seyoum A., Tadesse T., Nega A., Gebreyohannes A., Bejiga T., et al.]
+        publisher: American Journal of Plant Sciences
+        releaseDate: "2021"
+        url: https://doi.org/10.4236/ajps.2021.123027
+
+      - title: Combining ability and heterosis of sorghum hybrids for grain and biomass yield
+        authors: [Wagaw K., Tadesse T.]
+        publisher: American Journal of Plant Sciences
+        releaseDate: "2020"
+        url: https://doi.org/10.4236/AJPS.2020.1112151
+
+      - title: Gene action, combining ability and heterotic performance of Ethiopian sorghum lines under moisture stress
+        authors: [Wagaw K., Bantte K., Tadesse T.]
+        publisher: African Journal of Plant Science
+        releaseDate: "2020"
+        url: https://doi.org/10.5897/AJPS2019.1813
+
+      - title: Multi-environment trial and spatial analysis for yield performance of sorghum hybrids in dry lowland growing areas of Ethiopia
+        authors: [Wagaw K., Seyoum A., Nega A., Tadesse T., et al.]
+        publisher: Journal of Plant Breeding and Crop Science
+        releaseDate: "2020"
+        url: https://doi.org/10.5897/JPBCS2019.0850
+
+      - title: "Review on mechanisms of drought tolerance in Sorghum bicolor: Basis and breeding methods"
+        authors: [Wagaw K.]
         publisher: Academic Research Journal of Agricultural Science and Research
         releaseDate: "2019"
         url: https://doi.org/10.14662/ARJASR2019.007
 
     Projects:
+      - name: Integrative metabolomics, physiology, gene expression, and predictive modeling in Vitis vinifera under heatwave
+        summary: From physiology to metabolic and UAV-based thermal phenotyping.
+        start_date: 2023
+        end_date: 2026
+        highlights:
+          - Principal Investigator; funded by the International Organisation of Vine and Wine (OIV)
+
       - name: Phosphate response of Arabidopsis root growth and tissue ionome
         summary: Arabidopsis experiment on root growth and root and shoot elemental composition under phosphate-sufficient (P+) and phosphate-deficient (P-) conditions.
         start_date: 2026-09
         end_date: 2026-11
 
-      - name: Integrative metabolomics, physiology, and predictive modeling in Vitis vinifera under elevated temperature
-        summary: OIV-funded project linking physiology, metabolomics, UAV-based thermal phenotyping, gene expression, and AI-assisted forecasting to identify resilient grapevine varietal performance.
+      - name: Developing tools and germplasm for improved production and sustainability of table and wine-grapevine crop in the Middle East
         start_date: 2023
-        end_date: 2026
+        end_date: 2025
         highlights:
-          - Lead role / PI
-          - Funded by the International Organisation of Vine and Wine
+          - Leader and mentor; funded by the Ministry of Regional Cooperation, Israel
 
       - name: Small-scale community biorefining of sorghum for food, sugar, and biomaterials in rainfed areas of Eastern Africa
-        summary: Multi-institutional project focused on sorghum-based value chains and dryland production systems.
         start_date: 2019
         end_date: 2022
         highlights:
-          - Coordinator
-          - Funded by BIOINNOVATE Africa
+          - Coordinator; funded by BIOINNOVATE Africa
 
-      - name: Climate-smart interventions for smallholder farmers in Ethiopia
-        summary: Collaborative CultiAF-2 project with the University of Queensland and regional research institutes.
+      - name: Climate-smart interventions for dissection of sorghum root and transpiration efficiency in Ethiopia (CultiAF-2)
+        summary: With the University of Queensland and regional research institutes.
         start_date: 2019
         end_date: 2021
         highlights:
-          - Co-PI
-          - Funded by IDRC and ACIAR
+          - Co-Principal Investigator; funded by IDRC and ACIAR
 
-      - name: Modernizing Ethiopian Agricultural Research in Crop Improvement
-        summary: MERCI crop improvement initiative with the University of Queensland and regional research institutes.
+      - name: Modernizing Ethiopian Agricultural Research in Crop Improvement (MERCI-I)
+        summary: With the University of Queensland and regional research institutes.
         start_date: 2016
         end_date: 2020
         highlights:
-          - Component 2 focal person
-          - Funded by the Bill & Melinda Gates Foundation
+          - Component Leader; funded by the Bill & Melinda Gates Foundation
+
+      - name: Targeted approach to sorghum improvement
+        summary: With the University of Queensland and regional research institutes.
+        start_date: 2014
+        end_date: 2018
+        highlights:
+          - Focal Person; funded by the Bill & Melinda Gates Foundation and ACIAR
 
     Awards:
       - name: MPG-WIS Joint Postdoctoral Fellowship
         date: "2026"
         summary: Max Planck Society and Weizmann Institute of Science
-      - name: Research grant
-        date: "2023"
-        summary: International Organisation of Vine and Wine
-        highlights:
-          - OIV grant for integrative grapevine phenotyping and predictive modeling research.
       - name: AKIS Publication Prize
-        date: "2025"
+        date: 2025-07
         summary: Ben-Gurion University of the Negev
-      - name: MASOK research grant
+      - name: MASOK Research Grant
+        date: 2024-07
+        summary: Ben-Gurion University of the Negev
+      - name: Environmental Studies and Sustainability Scholarship
         date: "2024"
         summary: Ben-Gurion University of the Negev
-      - name: Travel grant
-        date: "2024"
-        summary: Prism Charitable Trust, Ben-Gurion University of the Negev
-      - name: Tamar Golan Africa Center Award
-        date: "2022"
+      - name: Prism Charitable Trust Travel Grant
+        date: 2024-01
         summary: Ben-Gurion University of the Negev
-      - name: Silver Medal recognition
-        date: "2016"
-        summary: 7th Ethiopian Science, Technology and Innovation Awards
-      - name: Distinction Honor Award
-        date: "2012"
+      - name: Research Grant as Principal Investigator
+        date: 2023-04
+        summary: International Organisation of Vine and Wine (OIV)
+      - name: Tamar Golan Africa Center Fellowship
+        date: 2022-07
+        summary: Ben-Gurion University of the Negev
+      - name: Recognition Silver Medal
+        date: 2016-11
+        summary: 7th Ethiopian Science, Technology and Innovation Exhibition
+      - name: BSc Great Distinction Honors Award
+        date: 2012-07
         summary: Haramaya University
 
     Skills:
-      - label: Crop physiology and phenotyping
+      - label: Abiotic stress physiology and phenotyping
         icon: fa-solid fa-seedling
-        details: Gas exchange (LI-COR 6800, LI-600), chlorophyll fluorescence (PAM), UAV thermal imaging, spectrophotometry of anthocyanins, carotenoids and chlorophyll, root phenotyping, root system architecture, shoot physiology
-      - label: Metabolomics and molecular phenotyping
+        details: LI-COR 6800 gas exchange and A/Ci curves, FvCB modeling (Vcmax, Jmax, TPU), Grassi-Magnani limitation partitioning, LI-600 porometry, MicroPAM fluorometry, stem water potential and leaf RWC, UAV thermal and multispectral imaging, root architecture (rhizobox, WinRHIZO, minirhizotron), ICP-OES ionomics and Cl⁻ exclusion thresholds, MHI and ERI stress indices
+      - label: Plant metabolomics
         icon: fa-solid fa-flask
-        details: GC-MS, LC-MS, HS-SPME-GC-MS, ICP-OES, metabolite identification, spectral curation, transcriptomics integration
-      - label: Computational biology and data science
+        details: Targeted and untargeted GC-MS and LC-MS, HS-SPME-GC-MS volatilomics, MassHunter, MS-DIAL, XCMS, annotation to MSI levels, QC-based normalization and drift correction in R, stress interaction modes
+      - label: Plant breeding and quantitative genetics
+        icon: fa-solid fa-dna
+        details: Variety development to release, GBS-based SNP genotyping, MAS, QTL mapping and GWAS (TASSEL, R), DArT-seq population genomics (PLINK, dartR, scikit-allel), multi-environment trials, combining ability, GxE and stability, radiation-induced mutagenesis, spatial analysis of field trials, breeding databases
+      - label: Molecular biology and biochemistry
+        icon: fa-solid fa-vial
+        details: RNA-seq and metabolome integration, RT-qPCR across ion transport, aquaporin, sugar metabolism and stress transcription factor genes, Arabidopsis mutant phenotyping, cryostat sectioning for LA-ICP-MS and MALDI-MSI, confocal microscopy
+      - label: Computation, networks and multi-omics
         icon: fa-solid fa-chart-line
-        details: R, Python, machine learning, predictive modeling, network analysis, multi-omics integration (DIABLO, MFA), PCA, PLS-DA, sPLS-DA, GxE analysis
-      - label: Research operations
-        icon: fa-solid fa-clipboard-check
-        details: Experimental design, multi-environment trials, SOPs, technical reports, ELN workflows, mentoring, project coordination
-
-    # Languages:
-    #   - name: Amharic
-    #     summary: Native
-    #   - name: English
-    #     summary: Fluent
+        details: R, Python, JavaScript and TypeScript, Gaussian graphical, Bayesian, correlation and differential networks, mediation analysis (igraph, Cytoscape, qgraph), mixOmics-DIABLO and MFA, random forest, elastic net, XGBoost, segmented regression, PCA, PLS-DA, sPLS-DA, mixed models
+      - label: Research software
+        icon: fa-solid fa-laptop-code
+        details: Phytomica (R package for trial design, mixed models, metabolomics and networks), RootPheno (Arabidopsis root traits from images), grapevine heatwave response app, breeding panel analysis app, HelixWalker (genomics and metabolomics browser tool), TrialBook field data app, 3D Plant Atlas
 
     Teaching and Mentoring:
       - bullet: "Assisted the laboratory component of a PhD-level metabolomics course at Ben-Gurion University of the Negev for four years."
       - bullet: "Mentored graduate students and junior researchers."
 
     Professional Service:
-      - bullet: "Reviewer for The Plant Cell, Plant Physiology, Plant Stress, Plant Physiology and Biochemistry, Scientia Horticulturae, Cogent Food & Agriculture, Journal of Crop Improvement, African Journal of Plant Science, African Journal of Agricultural Research, and African Journal of Biotechnology."
-      - bullet: "Member of the Israeli Society of Plant Sciences (since 2023), the Ethiopian Biotechnology Society, and the Crop Science Society of Ethiopia."
+      - bullet: "Reviewer for The Plant Cell, Plant Physiology, Plant Stress, PLOS One, Plant Physiology and Biochemistry, Scientia Horticulturae, Cogent Food & Agriculture, Journal of Crop Improvement, African Journal of Plant Science, African Journal of Agricultural Research, and African Journal of Biotechnology."
+      - bullet: "Member of the Israeli Society of Plant Sciences (since 2023), the Ethiopian Biotechnology Society (since 2021), and the Crop Science Society of Ethiopia (since 2016)."
 
     References:
       - name: Will be provided upon request
