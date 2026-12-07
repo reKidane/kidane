@@ -1,5 +1,5 @@
 # Automatically updated from OpenAlex. Edit script settings, not this file.
-# Last updated: 2026-11-30
+# Last updated: 2026-12-07
 - title: "Multiscale Phenomics Reveals a Varietal Signature of Grapevine Response to Heatwaves"
   year: 2026
   date: "2026-07-22"
@@ -106,7 +106,7 @@
   source: "Scientia Horticulturae"
   doi: "https://doi.org/10.1016/j.scienta.2025.113998"
   openalex: "https://openalex.org/W4407183634"
-  citations: 50
+  citations: 53
   type: "article"
 
 - title: "Metabolic and Physiological Analysis Reveals Distinct Salinity Tipping Point in Vitis Vinifera Cv. Syrah to Enter a Stress Response Mode"
