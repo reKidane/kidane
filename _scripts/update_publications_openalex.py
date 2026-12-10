@@ -161,7 +161,7 @@ def write_metrics(author, items):
         f"total_publications: {total_publications}\n",
         f"total_citations: {total_citations}\n",
         f"h_index_openalex_estimate: {h_index}\n",
-        "google_scholar: https://scholar.google.com/citations?user=0C-PTFgAAAAJ&hl=en\n",
+        "google_scholar: https://scholar.google.com/citations?user=sL1mbYoAAAAJ&hl=en\n",
         "researchgate: https://www.researchgate.net/profile/Kidanemaryam-Wagaw\n",
     ]
 
