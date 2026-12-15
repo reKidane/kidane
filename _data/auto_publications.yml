@@ -1,5 +1,5 @@
 # Automatically updated from OpenAlex. Edit script settings, not this file.
-# Last updated: 2026-12-07
+# Last updated: 2026-12-15
 - title: "Multiscale Phenomics Reveals a Varietal Signature of Grapevine Response to Heatwaves"
   year: 2026
   date: "2026-07-22"
@@ -46,24 +46,8 @@
     - "Naftali Lazarovitch"
     - "Aaron Fait"
   source: "SSRN Electronic Journal"
-  doi: "https://doi.org/10.2139/ssrn.6395920"
-  openalex: "https://openalex.org/W7135039750"
-  citations: 0
-  type: "preprint"
-
-- title: "Contrasting metabolic and physiological responses underlie rootstock-mediated tolerance to combined salinity and water-deficit stress in cv. Syrah"
-  year: 2026
-  date: "2026-01-01"
-  authors:
-    - "Kidanemaryam Reta"
-    - "Yaniv Lupo"
-    - "Noga Sikron"
-    - "Tania Acuña"
-    - "Naftali Lazarovitch"
-    - "Aaron Fait"
-  source: "SSRN Electronic Journal"
   doi: "https://doi.org/10.2139/ssrn.6443060"
-  openalex: "https://openalex.org/W7138866858"
+  openalex: "https://openalex.org/W7135039750"
   citations: 0
   type: "preprint"
 
@@ -79,7 +63,7 @@
   source: "Plant Stress"
   doi: "https://doi.org/10.1016/j.stress.2025.101050"
   openalex: "https://openalex.org/W4414475689"
-  citations: 8
+  citations: 7
   type: "article"
 
 - title: "Metabolic and physiological analysis reveals distinct salinity tipping point in Vitis vinifera cv. Syrah to enter a stress response mode"
@@ -106,21 +90,8 @@
   source: "Scientia Horticulturae"
   doi: "https://doi.org/10.1016/j.scienta.2025.113998"
   openalex: "https://openalex.org/W4407183634"
-  citations: 53
+  citations: 52
   type: "article"
-
-- title: "Metabolic and Physiological Analysis Reveals Distinct Salinity Tipping Point in Vitis Vinifera Cv. Syrah to Enter a Stress Response Mode"
-  year: 2025
-  date: "2025-01-01"
-  authors:
-    - "Kidanemaryam Reta"
-    - "Naftali Lazarovitch"
-    - "Aaron Fait"
-  source: "SSRN Electronic Journal"
-  doi: "https://doi.org/10.2139/ssrn.5109238"
-  openalex: "https://openalex.org/W4406750151"
-  citations: 0
-  type: "preprint"
 
 - title: "Improved berry and wine quality of Vitis vinifera L. cv. Gewürztraminer grown in an arid climate using a Y-shaped training system"
   year: 2024
@@ -140,23 +111,6 @@
   openalex: "https://openalex.org/W4392748351"
   citations: 12
   type: "article"
-
-- title: "Metabolic and Physiological Analysis Reveals Distinct Salinity Tipping Point in Vitis Vinifera Cv. Syrah to Enter a Stress Response Mode"
-  year: 2024
-  date: "2024-01-01"
-  authors:
-    - "Kidanemaryam Reta"
-    - "Yuval Shani"
-    - "Liron Summerfield"
-    - "Noga Sikron"
-    - "Tania Acuña"
-    - "Naftali Lazarovitch"
-    - "Aaron Fait"
-  source: "SSRN Electronic Journal"
-  doi: "https://doi.org/10.2139/ssrn.5031895"
-  openalex: "https://openalex.org/W4404648331"
-  citations: 0
-  type: "preprint"
 
 - title: "Effect of salinity and water regime, mediated by rootstock, on cv ‘Syrah’ must metabolite profile and vine physiology"
   year: 2022
